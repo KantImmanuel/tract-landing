@@ -89,7 +89,7 @@
   <!-- Content -->
   <main class="max-w-3xl mx-auto px-6 pt-8 pb-24 relative z-10">
     <h1 class="font-display text-4xl md:text-5xl text-white mb-3">Privacy Policy</h1>
-    <p class="text-sm text-white/30 mb-10">Last updated: March 2026</p>
+    <p class="text-sm text-white/30 mb-10">Last updated: August 2026</p>
 
     <div class="glass-card rounded-2xl p-8 md:p-10 space-y-10">
 
@@ -97,15 +97,16 @@
       <div>
         <h2 class="text-base font-bold text-sage-400 mb-3">What we collect</h2>
         <p class="text-sm text-white/50 leading-relaxed">
-          When you use Tract, we collect and store the following data tied to your account:
+          When you use Tract, we process information linked to your account, including:
         </p>
         <ul class="text-sm text-white/50 leading-relaxed mt-3 space-y-1.5 list-disc list-inside">
-          <li>Your email address (for login)</li>
-          <li>Photos of meals you upload</li>
-          <li>AI-extracted food names and ingredients</li>
-          <li>Bowel movement logs (timestamps and severity)</li>
-          <li>Daily check-in data (stress, sleep, hydration, etc.)</li>
-          <li>AI-generated correlation insights</li>
+          <li>Email address, optional display name, account ID, and sign-in provider ID</li>
+          <li>Meal descriptions and photos submitted for analysis</li>
+          <li>AI-extracted foods and ingredients</li>
+          <li>Bowel movement and symptom logs</li>
+          <li>Daily check-ins such as stress, sleep, hydration, exercise, alcohol, and menstrual status</li>
+          <li>Generated correlations, food statuses, and elimination challenges</li>
+          <li>APNs device tokens, IP address, request metadata, and backend error diagnostics</li>
         </ul>
       </div>
 
@@ -113,23 +114,47 @@
       <div>
         <h2 class="text-base font-bold text-sage-400 mb-3">How we use it</h2>
         <p class="text-sm text-white/50 leading-relaxed">
-          Your data is used solely to provide the Tract service — analyzing meals, logging symptoms, and identifying potential food triggers. We do not sell, share, or monetize your personal health data.
+          We use this information to authenticate you, provide meal and symptom tracking, generate possible food-pattern insights, deliver notifications, protect the service, and diagnose failures. We do not sell personal or health data, use it for advertising, or track you across other companies' apps and websites.
         </p>
       </div>
 
-      <!-- AI processing -->
+      <!-- Service providers and AI -->
       <div>
-        <h2 class="text-base font-bold text-sage-400 mb-3">AI processing</h2>
+        <h2 class="text-base font-bold text-sage-400 mb-3">Service providers and AI</h2>
         <p class="text-sm text-white/50 leading-relaxed">
-          Meal photos and logged data are sent to third-party AI providers (OpenAI and/or Anthropic) for food identification and correlation analysis. These providers process your data according to their respective privacy policies and do not use it to train models.
+          Meal photos and relevant logged data are sent to OpenAI to identify foods and provide app functionality. OpenAI processes API data under its business terms and configured data controls. We also use Railway for hosting and databases, Redis for short-lived job processing, Resend for email, Apple for push notifications, and Sentry for backend error monitoring. These providers process information on our behalf to operate Tract.
         </p>
       </div>
 
-      <!-- Data storage -->
+      <!-- Photo and account retention -->
       <div>
-        <h2 class="text-base font-bold text-sage-400 mb-3">Data storage</h2>
+        <h2 class="text-base font-bold text-sage-400 mb-3">Photo and account retention</h2>
         <p class="text-sm text-white/50 leading-relaxed">
-          Your data is stored on secure servers. Passwords are hashed using bcrypt and are never stored in plain text. You can request deletion of your account and all associated data at any time from the Settings page.
+          Tract does not currently persist meal photos in its own image storage. Photos remain in a short-lived processing job while analysis is attempted and are removed when processing succeeds or exhausts its retries. Other account records remain while your account is active. Deleting your account in Settings removes its database records and any configured image-storage prefix. Service-provider backups may remain temporarily according to their normal secure retention cycles.
+        </p>
+      </div>
+
+      <!-- Website data -->
+      <div>
+        <h2 class="text-base font-bold text-sage-400 mb-3">Website data</h2>
+        <p class="text-sm text-white/50 leading-relaxed">
+          Our public website uses Vercel Analytics and Speed Insights to understand aggregate site performance. It also loads site assets from Tailwind CSS and Google Fonts. These services may receive standard web request information such as IP address, browser, device, and page metadata. The website does not receive your Tract health logs.
+        </p>
+      </div>
+
+      <!-- Your choices -->
+      <div>
+        <h2 class="text-base font-bold text-sage-400 mb-3">Your choices and deletion</h2>
+        <p class="text-sm text-white/50 leading-relaxed">
+          You can enter a meal description instead of uploading a photo, disable notifications in iOS Settings, and permanently delete your account from Tract Settings. For access, correction, deletion, or other privacy questions, contact us using the address below.
+        </p>
+      </div>
+
+      <!-- Children -->
+      <div>
+        <h2 class="text-base font-bold text-sage-400 mb-3">Children</h2>
+        <p class="text-sm text-white/50 leading-relaxed">
+          Tract is not directed to children under 13, and we do not knowingly collect personal information from children under 13. Contact us if you believe a child has provided information to Tract.
         </p>
       </div>
 
